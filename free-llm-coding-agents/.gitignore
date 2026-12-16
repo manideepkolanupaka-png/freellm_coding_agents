@@ -1,0 +1,45 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.pnpm-store/
+
+# Env and secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Logs and temp
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.bak-*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PowerShell
+*.ps1xml
+*.pssc
+*.psd1.bak
+
+# OS
+.DS_Store
